@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan Umal & Septaria</title>
+
+  <!-- AOS Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Music -->
+  <audio id="music" loop>
+    <source src="assets/music.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- Cover Section -->
+  <section class="cover" id="cover">
+    <div class="cover-box">
+      <p>Kepada Yth:</p>
+      <h2 id="guestName">Tamu Undangan</h2>
+      <h1>Umal & Septaria</h1>
+      <button onclick="openInvite()">Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- Main Content (Hidden Initially) -->
+  <div id="main" class="hidden">
+    <!-- Hero Section -->
+    <section class="hero" data-aos="fade-up">
+      <h1>Bripda Umal Hidayanto</h1>
+      <p>&</p>
+      <h1>Septaria Alfi Fadila, A.Keb</h1>
+      <p>Minggu, 26 Juli 2026</p>
+    </section>
+
+    <!-- Parents Section -->
+    <section class="event" data-aos="fade-up">
+      <h2>Mempelai Pria</h2>
+      <p><b>Bripda Umal Hidayanto</b></p>
+      <p>Putra dari</p>
+      <p>Bapak A & Ibu A</p>
+      <br>
+      <h2>Mempelai Wanita</h2>
+      <p><b>Septaria Alfi Fadila, A.Keb</b></p>
+      <p>Putri dari</p>
+      <p>Bapak Sabariatin Widi Nugroho & Ibu Winarti</p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+      <h2 data-aos="fade-up">Galeri</h2>
+      <div class="grid">
+        <img src="assets/prewed1.jpg" data-aos="zoom-in" alt="Prewed 1">
+        <img src="assets/prewed2.jpg" data-aos="zoom-in" alt="Prewed 2">
+      </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown" data-aos="fade-up">
+      <h2>Menuju Hari Bahagia</h2>
+      <div id="timer">
+        <div><span id="d">0</span><p>Hari</p></div>
+        <div><span id="h">0</span><p>Jam</p></div>
+        <div><span id="m">0</span><p>Menit</p></div>
+        <div><span id="s">0</span><p>Detik</p></div>
+      </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="event" data-aos="fade-up">
+      <h2>Detail Acara</h2>
+      <p><b>Akad Nikah</b></p>
+      <p>Minggu, 26 Juli 2026</p>
+      <p>09.00 – 10.00 WIB</p>
+      <br>
+      <p><b>Resepsi</b></p>
+      <p>11.00 – 13.00 WIB</p>
+      <br>
+      <p><b>Lokasi</b></p>
+      <p>Gedung Balai Pamungkas</p>
+    </section>
+
+    <!-- Map Section -->
+    <section class="event" data-aos="fade-up">
+      <h2>Lokasi</h2>
+      <iframe
+        src="https://www.google.com/maps?q=Gedung+Balai+Pamungkas&output=embed"
+        width="80%"
+        height="300"
+        style="border:0; border-radius:20px;">
+      </iframe>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp" data-aos="fade-up">
+      <h2>RSVP</h2>
+      <form id="rsvpForm">
+        <input type="text" id="nama" placeholder="Nama" required>
+        <select id="status">
+          <option>Hadir</option>
+          <option>Tidak Hadir</option>
+        </select>
+        <button type="submit">Kirim</button>
+      </form>
+      <p id="result"></p>
+    </section>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

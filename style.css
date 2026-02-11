@@ -1,0 +1,84 @@
+/* ===============================
+   Global Styles
+=============================== */
+body {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  color: #7a1f2b;
+  text-align: center;
+}
+
+/* ===============================
+   Headings (Save the Date Style)
+=============================== */
+h1, h2 {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 2px;
+}
+
+/* ===============================
+   Hero Section (Bride and Groom Names)
+=============================== */
+.hero h1:first-child,
+.hero h1:last-of-type {
+  font-family: 'Great Vibes', cursive;
+  font-size: 64px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #b23a48;
+}
+
+.hero p {
+  font-family: 'Cinzel', serif;
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+/* ===============================
+   Cover Section
+=============================== */
+.cover-box h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  color: #b23a48;
+}
+
+/* ===============================
+   Save the Date Text Styles
+=============================== */
+.std-top {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 4px;
+  font-size: 20px;
+}
+
+.std-sub {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+/* ===============================
+   Body Text (Paragraphs, Inputs, etc.)
+=============================== */
+p, label, input, select {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+/* ===============================
+   RSVP Inputs
+=============================== */
+input, select {
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+}
+
+/* ===============================
+   Buttons
+=============================== */
+button {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 1px;
+}
